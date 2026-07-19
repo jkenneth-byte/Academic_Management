@@ -1,6 +1,6 @@
 # 📚 Academic Management System
 
-An intuitive, web-based grade management application designed specifically for elementary school teachers. Built with the MERN stack, this tool eliminates manual calculations by automatically computing student averages and provides a seamless one-click export to Excel for official record-keeping.
+An intuitive, web-based grade management application designed specifically for public elementary school teachers. Built with the MERN stack, this tool eliminates manual calculations by automatically computing student averages and provides a seamless one-click export to Excel for official record-keeping.
 
 ## ✨ Key Features
 
