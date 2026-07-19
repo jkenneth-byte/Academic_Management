@@ -14,7 +14,7 @@ An intuitive, web-based grade management application designed specifically for p
 
 This project is built using the **MERN** stack:
 
-* **Frontend:** React.js, Tailwind CSS (or your chosen CSS framework)
+* **Frontend:** React.js, ChakraUIv2
 * **Backend:** Node.js, Express.js
 * **Database:** MongoDB, Mongoose
 * **Key Libraries:** 
